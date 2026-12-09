@@ -1,5 +1,6 @@
 from django import forms
 
+
 class TaskForm(forms.Form):
     title = forms.CharField(
         max_length=100,
@@ -10,3 +11,7 @@ class TaskForm(forms.Form):
         widget=forms.Textarea,
         required=True
     )
+
+    def clean_title(self):
+        title = self.cleaned_data['title']
+        return title.strip()

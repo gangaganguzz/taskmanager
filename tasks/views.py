@@ -13,9 +13,11 @@ def create_task(request):
         form = TaskForm(request.POST)
 
         if form.is_valid():
+            cleaned_title = form.cleaned_data['title']
+
             return render(request, 'create_task.html', {
                 'form': form,
-                'success': 'Task form submitted successfully!'
+                'success': f'Task "{cleaned_title}" submitted successfully!'
             })
 
     return render(request, 'create_task.html', {'form': form})

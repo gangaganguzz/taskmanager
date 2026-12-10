@@ -1,15 +1,52 @@
 
+{% load static %}
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Task Manager</title>
+
+    <title>Task Manager | Home</title>
+
+    <link rel="stylesheet" href="{% static 'tasks/css/style.css' %}">
 </head>
+
 <body>
 
-    <h1>Welcome to Task Manager</h1>
-    <p>Manage your tasks easily and efficiently.</p>
+    <nav class="navbar">
+        <div class="logo">Task Manager</div>
+
+        <div class="nav-links">
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'create_task' %}">Create Task</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <p class="tagline">PLAN • ORGANIZE • COMPLETE</p>
+
+            <h1>Manage Your Tasks<br>
+                <span>Stay Productive!</span>
+            </h1>
+
+            <p class="description">
+                Organize your daily activities, manage your work
+                and keep track of your progress with Task Manager.
+            </p>
+
+            <a href="{% url 'create_task' %}" class="primary-btn">
+                Create Your First Task →
+            </a>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Task Manager. Stay Focused. Stay Productive.</p>
+    </footer>
 
 </body>
 </html>

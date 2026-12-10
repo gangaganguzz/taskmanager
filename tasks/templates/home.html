@@ -3,6 +3,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,36 +15,142 @@
 
 <body>
 
+    <!-- Navbar -->
     <nav class="navbar">
         <div class="logo">Task Manager</div>
 
         <div class="nav-links">
             <a href="{% url 'home' %}">Home</a>
             <a href="{% url 'create_task' %}">Create Task</a>
+            <a href="{% url 'task_list' %}">My Tasks</a>
         </div>
     </nav>
 
-    <section class="hero">
-        <div class="hero-content">
 
-            <p class="tagline">PLAN • ORGANIZE • COMPLETE</p>
+    <!-- Hero Section -->
+    <section class="home-hero">
 
-            <h1>Manage Your Tasks<br>
-                <span>Stay Productive!</span>
+        <div class="home-hero-content">
+
+            <span class="home-tag">✦ YOUR PERSONAL PRODUCTIVITY SPACE</span>
+
+            <h1>
+                Organize Your Day.<br>
+                <span>Achieve More.</span>
             </h1>
 
-            <p class="description">
-                Organize your daily activities, manage your work
-                and keep track of your progress with Task Manager.
+            <p>
+                Plan your tasks, stay focused and make every day productive.
+                Everything you need to manage your daily activities in one place.
             </p>
 
-            <a href="{% url 'create_task' %}" class="primary-btn">
-                Create Your First Task →
-            </a>
+            <div class="home-buttons">
+                <a href="{% url 'create_task' %}" class="home-primary-btn">
+                    + Create New Task
+                </a>
+
+                <a href="{% url 'task_list' %}" class="home-secondary-btn">
+                    View My Tasks →
+                </a>
+            </div>
+
+            <div class="home-note">
+                <span>✓</span> Simple planning. Better productivity.
+            </div>
 
         </div>
+
+
+        <!-- Preview Card -->
+        <div class="home-preview">
+
+            <div class="preview-top">
+                <div>
+                    <span class="preview-small">YOUR WORKSPACE</span>
+                    <h2>Stay on Track</h2>
+                </div>
+
+                <div class="preview-icon">✓</div>
+            </div>
+
+            <div class="preview-task">
+                <div class="preview-check">✓</div>
+                <div>
+                    <h3>Plan your day</h3>
+                    <p>Organize your daily activities</p>
+                </div>
+                <span class="preview-done">Done</span>
+            </div>
+
+            <div class="preview-task">
+                <div class="preview-circle"></div>
+                <div>
+                    <h3>Manage your tasks</h3>
+                    <p>Keep everything organized</p>
+                </div>
+                <span class="preview-pending">To do</span>
+            </div>
+
+            <div class="preview-task">
+                <div class="preview-circle"></div>
+                <div>
+                    <h3>Track your progress</h3>
+                    <p>Complete tasks one by one</p>
+                </div>
+                <span class="preview-pending">To do</span>
+            </div>
+
+            <div class="preview-footer">
+                Small steps lead to big achievements.
+            </div>
+
+        </div>
+
     </section>
 
+
+    <!-- Features Section -->
+    <section class="home-features">
+
+        <div class="features-heading">
+            <span>WHAT YOU CAN DO</span>
+            <h2>Everything in One Place</h2>
+            <p>Manage your daily work with simple and useful features.</p>
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon purple">✚</div>
+                <h3>Create Tasks</h3>
+                <p>Add your tasks with a title and description.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon blue">☷</div>
+                <h3>View Tasks</h3>
+                <p>See all your created tasks in one place.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon green">✓</div>
+                <h3>Track Progress</h3>
+                <p>Mark tasks as completed when you finish them.</p>
+            </div>
+
+        </div>
+
+        <div class="home-bottom-action">
+            <h2>Ready to get things done?</h2>
+            <a href="{% url 'task_list' %}" class="home-primary-btn">
+                Explore My Tasks →
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
     <footer>
         <p>© 2026 Task Manager. Stay Focused. Stay Productive.</p>
     </footer>
